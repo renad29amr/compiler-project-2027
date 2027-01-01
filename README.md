@@ -1,17 +1,17 @@
+
 # 🧩 JASON Compiler
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Language-C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/Language-C%23-68217A?style=for-the-badge\&logo=csharp\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Framework-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Framework-.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/UI-Windows%20Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/UI-Windows%20Forms-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-Compiler-2EA44F?style=for-the-badge](https://img.shields.io/badge/Project-Compiler-2EA44F?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framework-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/UI-Windows%20Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Project-Compiler-2EA44F?style=for-the-badge" />
+</p>
 
-\<p align="center">
-&#x20; \<b>A compiler project developed to analyze and process programs written in the JASON programming language.\</b>
-\</p>
+<p align="center">
+  <b>A compiler project developed to analyze and process programs written in the JASON programming language.</b>
+</p>
 
----
 
 ## 📌 Project Overview
 
