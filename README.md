@@ -1,5 +1,44 @@
 # JASON Compiler
 
+# 🧩 JASON Compiler
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framework-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/UI-Windows%20Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Project-Compiler-2EA44F?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>A compiler project for the JASON programming language</b>
+</p>
+
+---
+
+## 📌 Project Overview
+
+## ✨ Main Features
+
+### 🔍 1. Lexical Analysis – Scanner
+
+### 🌳 2. Syntax Analysis – Parser
+
+### 🧠 3. Semantic Analysis
+
+### ⚙️ 4. Dynamic Evaluation
+
+## 🔄 Compiler Architecture
+
+## 🛠️ Technologies Used
+
+## 📁 Project Structure
+
+## 💻 Example JASON Program
+
+## ⚠️ Error Handling
+
+## 🎯 Conclusion
+
 A compiler project developed to analyze and process programs written in the JASON programming language. The project implements the main compiler phases, starting from lexical analysis and syntax parsing, followed by semantic analysis and dynamic evaluation.
 
 ## Project Overview
