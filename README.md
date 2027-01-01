@@ -89,9 +89,12 @@ Implemented capabilities include:
 - Array bounds checking.
 - A loop execution guard to prevent uncontrolled execution.
 
-## Compiler Architecture
+
 
 The project follows a multi-stage compiler architecture:
+## Compiler Architecture
+
+The compiler follows a multi-stage architecture to process JASON source code:
 
 ```text
           Source Code
@@ -121,52 +124,3 @@ The project follows a multi-stage compiler architecture:
                |
                v
        Error Reporting
-
-
-
-       ## Technologies Used
-
-- C#
-- .NET
-- Windows Forms
-- Regular Expressions
-- Object-Oriented Programming
-- Data Structures
-
-## Project Structure
-
-The main compiler components are organized into separate modules:
-
-| Component | Responsibility |
-|---|---|
-| Scanner | Lexical analysis and token generation |
-| Parser | Syntax validation and parse tree construction |
-| Semantic Analyzer | Semantic validation, symbol management, and evaluation |
-| Windows Forms | User interface for interacting with the compiler |
-
-## Example JASON Program
-
-```jason
-fun main() {
-    var x: Int = 10;
-    var y: Int = 20;
-
-    if (x < y) {
-        print(x + y);
-    } else {
-        print(x);
-    }
-}
-
-## Error Handling
-
-The compiler detects errors across different stages:
-
-- **Lexical Errors:** Invalid tokens or unrecognized characters.
-- **Syntax Errors:** Invalid program structures or grammar violations.
-- **Semantic Errors:** Undeclared variables, duplicate declarations, incompatible types, and invalid function usage.
-- **Evaluation Errors:** Issues such as division by zero and invalid array access.
-
-## Conclusion
-
-The JASON Compiler demonstrates the implementation of fundamental compiler concepts through a modular architecture. It combines lexical analysis, syntax analysis, semantic validation, symbol table management, scope handling, and dynamic evaluation to process programs written in the JASON language.
