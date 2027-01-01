@@ -91,10 +91,8 @@ Implemented capabilities include:
 
 
 
-The project follows a multi-stage compiler architecture:
-## Compiler Architecture
 
-The compiler follows a multi-stage architecture to process JASON source code:
+## Compiler Architecture
 
 ```text
           Source Code
@@ -124,7 +122,7 @@ The compiler follows a multi-stage architecture to process JASON source code:
                |
                v
        Error Reporting
-
+```
 
 ## Technologies Used
 
@@ -160,6 +158,7 @@ fun main() {
     }
 }
 ```
+
 
 ## Error Handling
 
