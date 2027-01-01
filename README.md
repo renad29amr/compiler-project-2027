@@ -138,9 +138,14 @@ The project includes dynamic evaluation for supported language constructs.
 
 ---
 
+
 ## 🛠️ Technologies Used
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-68217A?style=flat-square\&logo=csharp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Windows%20Forms-0078D6?style=flat-square&logo=windows&logoColor=white](https://img.shields.io/badge/Windows%20Forms-0078D6?style=flat-square\&logo=windows\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows%20Forms-0078D6?style=flat-square&logo=windows&logoColor=white" />
+</p>
 
 - C#
 - .NET
@@ -148,6 +153,7 @@ The project includes dynamic evaluation for supported language constructs.
 - Regular Expressions
 - Object-Oriented Programming
 - Data Structures
+
 
 ---
 
@@ -198,6 +204,8 @@ The JASON Compiler demonstrates the implementation of fundamental compiler conce
 
 ---
 
-\<p align="center">
-&#x20; \<b>🚀 JASON Compiler — From Source Code to Semantic Analysis\</b>
-\</p>
+
+<p align="center">
+  <b>🚀 JASON Compiler — From Source Code to Semantic Analysis</b>
+</p>
+
